@@ -1,0 +1,6 @@
+@EndUserText.label: 'SAAccelerate Discovery Extractor'
+define service ZUI_SAA_DISCOVERY {
+  expose ZC_SAA_CompanyCode     as CompanyCode;
+  expose ZC_SAA_Plant           as Plant;
+  expose ZC_SAA_StorageLocation as StorageLocation;
+}

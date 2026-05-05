@@ -1,0 +1,13 @@
+@EndUserText.label: 'SAAccelerate Plant Access'
+@MappingRole: true
+define role ZR_SAA_PLANT {
+  grant select on ZI_SAA_Plant
+    where ( CompanyCode ) = aspect pfcg_auth(
+      F_BKPF_BUK,
+      BUKRS,
+      ACTVT = '03'
+    );
+
+  grant select on ZC_SAA_Plant
+    where inheriting conditions from entity ZI_SAA_Plant;
+}
